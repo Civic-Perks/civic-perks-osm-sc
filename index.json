@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "SC",
+  "name": "Seychelles"
+ },
+ "at": "2026-12-07T19:47:49Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 4581,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 4581,
+   "bytes": 326816,
+   "south": -12.3371,
+   "north": -3.7135
+  }
+ ],
+ "bytes": 326816,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 88,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 88,
+    "bytes": 6252,
+    "south": -10.123,
+    "north": -4.2989
+   }
+  ],
+  "bytes": 6252,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-sc",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 360
+}
