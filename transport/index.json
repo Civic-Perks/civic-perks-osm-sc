@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "SC",
+  "name": "Seychelles"
+ },
+ "at": "2026-12-22T04:09:40Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1029,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 1029,
+   "bytes": 158443,
+   "south": -7.0762,
+   "north": -4.2983
+  }
+ ],
+ "bytes": 158443,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 128,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 128,
+    "bytes": 85387
+   }
+  ],
+  "bytes": 85387,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
